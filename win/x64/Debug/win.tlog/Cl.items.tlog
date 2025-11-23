@@ -1,0 +1,12 @@
+C:\Users\antic\source\repos\win\win\main.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\main.obj
+C:\Users\antic\source\repos\win\win\utils.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\utils.obj
+C:\Users\antic\source\repos\win\win\hooks.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\hooks.obj
+C:\Users\antic\source\repos\win\win\renderer.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\renderer.obj
+C:\Users\antic\source\repos\win\win\window.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\window.obj
+C:\Users\antic\source\repos\win\win\ui.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\ui.obj
+C:\Users\antic\source\repos\win\win\imgui\imgui.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui.obj
+C:\Users\antic\source\repos\win\win\imgui\imgui_draw.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui_draw.obj
+C:\Users\antic\source\repos\win\win\imgui\imgui_tables.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui_tables.obj
+C:\Users\antic\source\repos\win\win\imgui\imgui_widgets.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui_widgets.obj
+C:\Users\antic\source\repos\win\win\imgui\backends\imgui_impl_win32.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui_impl_win32.obj
+C:\Users\antic\source\repos\win\win\imgui\backends\imgui_impl_dx11.cpp;C:\Users\antic\source\repos\win\win\x64\Debug\imgui_impl_dx11.obj
